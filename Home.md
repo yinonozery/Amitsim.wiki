@@ -2,4 +2,4 @@
 
 # Amitsim
 
-# About the association
+# About
