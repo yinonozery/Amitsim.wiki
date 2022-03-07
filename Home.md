@@ -3,3 +3,4 @@
 # Amitsim
 
 # About
+Amitsim provides a space for young widows and widowers and their young children to give voice to their deepest pains and fears, to connect with others who experienced the same trauma, to receive psychological support, and to create a new, healthy normal for their family.
