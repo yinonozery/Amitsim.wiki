@@ -12,5 +12,7 @@
 * Only administrators have the authority to check and modify volunteers' information and approve new volunteers.
 * The website and the app will be available 24/7.
 * The website and the app will be user-friendly interface. 
-* The site should load in 3 seconds when the number of simultaneous users is greater than 10000.
+* Each page must load within 2 seconds.
 * Each request should be processed within 5 seconds.
+* The system needs to support 2000 people at a time.
+
