@@ -1,4 +1,4 @@
-# Team
+# Our Team
 * [Yinon Ozery](https://github.com/yinonozery) 
 * [Amit Hemo](https://github.com/Amit-Hemo)
 * [Nadav Buchwalter](https://github.com/NadavBuchwalter)
