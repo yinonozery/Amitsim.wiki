@@ -6,17 +6,19 @@
 * Volunteers can change details / add comments of the people that they are visiting.
 * All events and calls history will be saved and will be shown to the administrator.
 * The users will be able to change their passwords.
-* Each user will be authenticated once he/she tries to log into the system.	
+* Each user will be authenticated once he/she tries to log into the system.
+* The system will hold databases for users, cases for assistance, and administrator events. 	
 
 ***
 # Non-functional requirement
 * Only administrators have the authority to check and modify volunteers' information and approve new volunteers.
 * Only administrators can add/modify new requests for assistance to a list of cases and volunteers can report the status for each case they are involved in (finished/on the way/failed).
+* Only administrators can add/modify/delete new events, and the appropriate professionals to the database. Volunteers can sign up for these events and choose one or more roles for participating.  
 * The website and the app will be available 24/7.
 * The website and the app will be a user-friendly interface. 
 * Each page must load within 2 seconds.
 * Each request should be processed within 5 seconds.
-* The system needs to support 2000 people at a time.
+* The system needs to support 10000 people at a time.
 * Each page should be optimized for screens with a width less than 640px (the approximated width of mobile devices).
 
 
