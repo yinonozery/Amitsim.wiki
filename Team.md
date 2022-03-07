@@ -1,4 +1,5 @@
-* [Yinon Ozery](https://github.com/yinonozery)
+# Team
+* [Yinon Ozery](https://github.com/yinonozery) 
 * [Amit Hemo](https://github.com/Amit-Hemo)
 * [Nadav Buchwalter](https://github.com/NadavBuchwalter)
 * [Shiran Glasser](https://github.com/ShiranGlasser)
