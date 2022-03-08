@@ -13,7 +13,7 @@
 # Non-functional requirement
 * Only administrators have the authority to check and modify volunteers' information and approve new volunteers.
 * Only administrators can add/modify new requests for assistance to a list of cases and volunteers can report the status for each case they are involved in (finished/on the way/failed).
-* Only administrators can add/modify/delete new events, and the appropriate professionals to the database. Volunteers can sign up for these events and choose one or more roles for participating.  
+* Only administrators have the authority to add/modify/delete events and calls.
 * The website and the app will be available 24/7.
 * The website and the app will be a user-friendly interface. 
 * Each page must load within 2 seconds.
