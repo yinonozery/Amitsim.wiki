@@ -1,1 +1,1 @@
-![Amitsim](https://user-images.githubusercontent.com/74764366/158065486-fbb666b3-46b6-4c26-9ae6-eaec7ebf69ed.jpg)
+![image](https://user-images.githubusercontent.com/74764366/158065557-7d73d426-e541-492d-aab0-4fcef0a4ba51.png)
