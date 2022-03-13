@@ -3,8 +3,11 @@
 
 # Use Cases Templates
 **Name** – Watch & Sign up to an event / call.
+
 **Brief Description** – Volunteer can watch relevant events/calls and assign himself to one of them.
+
 **Actors** – Volunteer and Admins.
+
 **Preconditions** – User must registered, be approved by admin and login to system.
 **Basic Flow** –
 1. The user chooses this option.
