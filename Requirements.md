@@ -1,4 +1,5 @@
 # Functional Requirements
+* The app is web-based application.
 * Guests can register as volunteers and wait for approval.
 * When signing up, each user who is a volunteer can choose areas and fields preferences for volunteering. 
 * The administrator can approve new volunteers' requests.
@@ -7,7 +8,8 @@
 * All events and calls history will be saved and will be shown to the administrator.
 * The users will be able to change their passwords.
 * Each user will be authenticated once he/she tries to log into the system.
-* The system will hold databases for users, cases for assistance, and administrator events. 	
+* The system will hold databases for users, cases for assistance, and administrator events.	
+* Each event/call will have an option to navigate to the specific address via Waze, Google Maps.
 
 ***
 # Non-functional requirement
@@ -20,8 +22,3 @@
 * Each request should be processed within 5 seconds.
 * The system needs to support 10000 people at a time.
 * Each page should be optimized for screens with a width less than 640px (the approximated width of mobile devices).
-
-
-
-
-
