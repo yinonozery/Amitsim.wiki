@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/74764366/158065557-7d73d426-e541-492d-aab0-4fcef0a4ba51.png)
 
 # Use Cases Templates
-**Name **– Watch & Sign up to an event / call.
+**Name** – Watch & Sign up to an event / call.
 **Brief Description** – Volunteer can watch relevant events/calls and assign himself to one of them.
 **Actors** – Volunteer and Admins.
 **Preconditions** – User must registered, be approved by admin and login to system.
