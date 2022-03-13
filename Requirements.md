@@ -9,7 +9,9 @@
 * The users will be able to change their passwords.
 * Each user will be authenticated once he/she tries to log into the system.
 * The system will hold databases for users, cases for assistance, and administrator events.	
-* Each event/call will have an option to navigate to the specific address via Waze, Google Maps.
+* Each event/call will have an option to navigate to the specific address via Waze and Google Maps.
+* All the calls to a certain family must be delivered by the same volunteer.
+* The administrator will have the option to export specific information to an excel file.
 
 ***
 # Non-functional requirement
