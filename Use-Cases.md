@@ -46,21 +46,21 @@
 
 ***
 
-**Name** - Watch all existing events / calls.
+**Name** – Watch all existing events / calls.
 
-**Brief Description** - The admin should have an option to supervise and update all the active events on the system in real-time.
+**Brief Description** – The admin should have an option to supervise and update all the active events on the system in real-time.
 
-**Actors** - Admin.
+**Actors** – Admin.
 
-**Preconditions** - The admin should log in as an Admin and has Admin permissions.
+**Preconditions** – The admin should log in as an Admin and has Admin permissions.
 
-**Basic Flow** -
+**Basic Flow** –
 1. The admin chooses this option.
 2. The system shows a dashboard of all open events and their statuses, details, and volunteers.
 3. The admin can choose to export the information,
 4. The admin can choose to change or update an event's details.
 5. The system saves the changes to the system database.
  
-**Exception Flows** - The admin tries to watch the active event, there is no event to show, the system shows a message that there is no event.
+**Exception Flows** – The admin tries to watch the active event, there is no event to show, the system shows a message that there is no event.
 
-**Post Conditions** - The admin gets a mapping page of all the active events and can supervise all the volunteers and the events statuses.
+**Post Conditions** – The admin gets a mapping page of all the active events and can supervise all the volunteers and the events statuses.
