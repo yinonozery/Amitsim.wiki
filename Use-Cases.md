@@ -54,7 +54,7 @@
 
 **Preconditions** - The admin should log in as an Admin and has Admin permissions.
 
-**Basic Flow**
+**Basic Flow** -
 1. The admin chooses this option.
 2. The system shows a dashboard of all open events and their statuses, details, and volunteers.
 3. The admin can choose to export the information,
