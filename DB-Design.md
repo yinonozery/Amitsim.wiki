@@ -1,5 +1,4 @@
-<img width="684" alt="111" src="https://user-images.githubusercontent.com/96018625/159173928-9fdfa9fd-9889-4010-9fc0-0f8825e51f9c.png">
-
+![image](https://user-images.githubusercontent.com/74764366/160822231-5ef69957-2ad9-42f2-ae97-8ca955762fd5.png)
 
 
 [DB.pdf](https://github.com/yinonozery/Amitsim/files/8311768/DB.pdf)
