@@ -5,4 +5,4 @@
 [Presentation 2 - volunteer.pptx](https://github.com/yinonozery/Amitsim/files/8653008/Presentation.2.volunteer.pptx)
 
 
-Hi everyone , me and @Amit-Hemo are uploaded the presentations , if someone has comments please let us know. 
+Hi everyone , me and @Amit-Hemo uploaded the presentations , if someone has comments please let us know. 
