@@ -1,4 +1,4 @@
-Welcome to the Amitsim wiki!
+# Welcome to the Amitsim wiki!
 ***
 **Demo website:** https://amitsim.netlify.com
 
